@@ -1,0 +1,24 @@
+﻿ 
+Interface name : WiFi 2 
+There are 2 networks currently visible. 
+
+SSID 1 : 
+    Network type            : Infrastructure
+    Authentication          : WPA3-Personal
+    Encryption              : CCMP 
+    BSSID 1                 : 02:00:5e:00:00:01
+         Signal             : 99%  
+         Radio type         : 802.11ax
+         Band               : 2.4 GHz
+         Channel            : 1 
+         Details            :  (H2E Not supported) 
+         QoS MSCS Supported    : 0
+         QoS Map Supported     : 0
+         Basic rates (Mbps) : 1 2 5.5 11
+         Other rates (Mbps) : 6 9 12 18 24 36 48 54
+
+SSID 2 : Gorilla
+    Network type            : Infrastructure
+    Authentication          : WPA3-Personal
+    Encryption              : CCMP 
+

@@ -1,0 +1,28 @@
+﻿
+There is 1 interface on the system: 
+
+    Name                   : WiFi 2
+    Description            : Intel(R) Wi-Fi 6E AX210 160MHz
+    GUID                   : 2227723b-8686-493d-9146-28d777b00d67
+    Physical address       : 6a:72:2d:68:08:1b
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : Gorilla
+    AP BSSID               : 02:00:5e:00:00:01
+    Band                   : 2.4 GHz
+    Channel                : 1
+    Connected Akm-cipher   : [ akm = 00-0f-ac:08, cipher =  00-0f-ac:04 ]
+    Network type           : Infrastructure
+    Radio type             : 802.11ax
+    Authentication         : WPA3-Personal
+    Cipher                 : CCMP
+    Connection mode        : Auto Connect
+    Receive rate (Mbps)    : 287
+    Transmit rate (Mbps)   : 287
+    Signal                 : 99% 
+    Rssi                   : -20
+    Profile                : Gorilla 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0
+

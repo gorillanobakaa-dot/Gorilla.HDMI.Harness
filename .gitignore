@@ -1,0 +1,10 @@
+# created on the machine, never published: may hold TV address, MAC, pairing token, serial
+config.json
+logs/*
+!logs/.keep
+reports/
+state/
+__pycache__/
+*.pyc
+.venv/
+venv/
